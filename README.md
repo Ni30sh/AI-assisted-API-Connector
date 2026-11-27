@@ -11,7 +11,7 @@ A local TF-IDF and Logistic Regression pipeline classifies connector errors.
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-export LLM_API_KEY="your-provider-api-key"
+export LLM_API_KEY="your-provider-api-key" in mapping line 18
 # Optional: LLM_MODEL=gpt-4o-mini, LLM_BASE_URL=https://api.openai.com/v1
 # Optional: DATABASE_PATH=./connector.db
 uvicorn app.main:app --reload
